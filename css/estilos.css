@@ -1,0 +1,61 @@
+
+
+.container {
+
+    width: 800px;
+    height: 600px;
+    margin:auto;
+    border: 1px solid black;
+
+}
+p{
+    font-family: Arial;
+
+    Strong{
+        color:red;
+
+    }
+}
+.entradilla strong{
+    color:blue;
+}
+ul li strong{
+    color:green;
+}
+ul a{
+    color:blueviolet;
+
+}.header{
+    margin: 0
+
+    background-color: brown;
+padding: 70px 0;
+text-align:center;
+font-family:arial;
+font-size: 50px;
+color:white;
+
+
+
+
+.nav{
+
+background-color: antiquewhite
+height: 400px;
+margin: 0;
+
+.section{
+    background-color: antiquewhite;
+    height: 400px;
+
+
+}
+
+.aside{
+
+    background-color: coral;
+    height: 400px;
+    margin:0;
+}
+
+}
